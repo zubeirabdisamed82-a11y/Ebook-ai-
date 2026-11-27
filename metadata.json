@@ -1,0 +1,6 @@
+{
+  "name": "Ebook AI",
+  "description": "Turn your ideas, stories, and imagination into books with Ebook AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
